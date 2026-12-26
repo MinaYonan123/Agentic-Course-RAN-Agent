@@ -1,0 +1,72 @@
+{"id": "INC000", "fault": "bad_config_change", "cells": ["CELL06C"], "start": "2026-11-05T05:00:00", "end": "2026-11-05T07:30:00", "split": "dev"}
+{"id": "INC001", "fault": "transport_degradation", "cells": ["CELL01A", "CELL01B", "CELL01C", "CELL05A", "CELL05B", "CELL05C", "CELL09A", "CELL09B", "CELL09C", "CELL13A", "CELL13B", "CELL13C", "CELL17A", "CELL17B", "CELL17C"], "start": "2026-11-03T00:30:00", "end": "2026-11-03T01:45:00", "split": "dev"}
+{"id": "INC002", "fault": "sleeping_cell", "cells": ["CELL17B"], "start": "2026-11-13T10:15:00", "end": "2026-11-13T11:30:00", "split": "dev"}
+{"id": "INC003", "fault": "power_failure", "cells": ["CELL07C"], "start": "2026-11-14T10:15:00", "end": "2026-11-14T11:15:00", "split": "dev"}
+{"id": "INC004", "fault": "interference", "cells": ["CELL19B"], "start": "2026-11-12T19:45:00", "end": "2026-11-12T21:30:00", "split": "dev"}
+{"id": "INC005", "fault": "planned_maintenance", "cells": ["CELL00C"], "start": "2026-11-03T20:00:00", "end": "2026-11-03T22:30:00", "split": "dev"}
+{"id": "INC006", "fault": "bad_config_change", "cells": ["CELL08C"], "start": "2026-11-03T11:45:00", "end": "2026-11-03T13:30:00", "split": "dev"}
+{"id": "INC007", "fault": "transport_degradation", "cells": ["CELL01A", "CELL01B", "CELL01C", "CELL05A", "CELL05B", "CELL05C", "CELL09A", "CELL09B", "CELL09C", "CELL13A", "CELL13B", "CELL13C", "CELL17A", "CELL17B", "CELL17C"], "start": "2026-11-13T18:00:00", "end": "2026-11-13T20:30:00", "split": "dev"}
+{"id": "INC008", "fault": "sleeping_cell", "cells": ["CELL01A"], "start": "2026-11-14T01:30:00", "end": "2026-11-14T02:45:00", "split": "dev"}
+{"id": "INC009", "fault": "power_failure", "cells": ["CELL04C"], "start": "2026-11-14T10:15:00", "end": "2026-11-14T11:15:00", "split": "dev"}
+{"id": "INC010", "fault": "interference", "cells": ["CELL12A"], "start": "2026-11-14T11:45:00", "end": "2026-11-14T14:15:00", "split": "dev"}
+{"id": "INC011", "fault": "planned_maintenance", "cells": ["CELL01A"], "start": "2026-11-06T17:00:00", "end": "2026-11-06T18:00:00", "split": "dev"}
+{"id": "INC012", "fault": "bad_config_change", "cells": ["CELL11C"], "start": "2026-11-04T20:00:00", "end": "2026-11-04T22:00:00", "split": "dev"}
+{"id": "INC013", "fault": "transport_degradation", "cells": ["CELL00A", "CELL00B", "CELL00C", "CELL04A", "CELL04B", "CELL04C", "CELL08A", "CELL08B", "CELL08C", "CELL12A", "CELL12B", "CELL12C", "CELL16A", "CELL16B", "CELL16C"], "start": "2026-11-05T01:45:00", "end": "2026-11-05T04:45:00", "split": "dev"}
+{"id": "INC014", "fault": "sleeping_cell", "cells": ["CELL02B"], "start": "2026-11-14T04:15:00", "end": "2026-11-14T06:15:00", "split": "dev"}
+{"id": "INC015", "fault": "power_failure", "cells": ["CELL11C"], "start": "2026-11-05T20:30:00", "end": "2026-11-05T21:45:00", "split": "dev"}
+{"id": "INC016", "fault": "interference", "cells": ["CELL12B"], "start": "2026-11-14T04:15:00", "end": "2026-11-14T06:00:00", "split": "dev"}
+{"id": "INC017", "fault": "planned_maintenance", "cells": ["CELL07C"], "start": "2026-11-04T01:45:00", "end": "2026-11-04T04:45:00", "split": "dev"}
+{"id": "INC018", "fault": "bad_config_change", "cells": ["CELL15A"], "start": "2026-11-03T08:00:00", "end": "2026-11-03T09:00:00", "split": "dev"}
+{"id": "INC019", "fault": "transport_degradation", "cells": ["CELL01A", "CELL01B", "CELL01C", "CELL05A", "CELL05B", "CELL05C", "CELL09A", "CELL09B", "CELL09C", "CELL13A", "CELL13B", "CELL13C", "CELL17A", "CELL17B", "CELL17C"], "start": "2026-11-06T09:15:00", "end": "2026-11-06T12:00:00", "split": "dev"}
+{"id": "INC020", "fault": "sleeping_cell", "cells": ["CELL14B"], "start": "2026-11-13T08:00:00", "end": "2026-11-13T10:30:00", "split": "dev"}
+{"id": "INC021", "fault": "power_failure", "cells": ["CELL16B"], "start": "2026-11-08T16:45:00", "end": "2026-11-08T19:30:00", "split": "dev"}
+{"id": "INC022", "fault": "interference", "cells": ["CELL12B"], "start": "2026-11-11T16:00:00", "end": "2026-11-11T18:15:00", "split": "dev"}
+{"id": "INC023", "fault": "planned_maintenance", "cells": ["CELL06B"], "start": "2026-11-07T07:00:00", "end": "2026-11-07T08:30:00", "split": "dev"}
+{"id": "INC024", "fault": "bad_config_change", "cells": ["CELL14C"], "start": "2026-11-07T04:45:00", "end": "2026-11-07T06:00:00", "split": "dev"}
+{"id": "INC025", "fault": "transport_degradation", "cells": ["CELL00A", "CELL00B", "CELL00C", "CELL04A", "CELL04B", "CELL04C", "CELL08A", "CELL08B", "CELL08C", "CELL12A", "CELL12B", "CELL12C", "CELL16A", "CELL16B", "CELL16C"], "start": "2026-11-08T09:30:00", "end": "2026-11-08T12:30:00", "split": "dev"}
+{"id": "INC026", "fault": "sleeping_cell", "cells": ["CELL10B"], "start": "2026-11-09T07:45:00", "end": "2026-11-09T10:30:00", "split": "dev"}
+{"id": "INC027", "fault": "power_failure", "cells": ["CELL06A"], "start": "2026-11-03T13:15:00", "end": "2026-11-03T14:30:00", "split": "dev"}
+{"id": "INC028", "fault": "interference", "cells": ["CELL10C"], "start": "2026-11-10T22:00:00", "end": "2026-11-10T23:30:00", "split": "dev"}
+{"id": "INC029", "fault": "planned_maintenance", "cells": ["CELL16A"], "start": "2026-11-09T07:00:00", "end": "2026-11-09T08:30:00", "split": "dev"}
+{"id": "INC030", "fault": "bad_config_change", "cells": ["CELL19C"], "start": "2026-11-12T10:15:00", "end": "2026-11-12T12:45:00", "split": "dev"}
+{"id": "INC031", "fault": "transport_degradation", "cells": ["CELL00A", "CELL00B", "CELL00C", "CELL04A", "CELL04B", "CELL04C", "CELL08A", "CELL08B", "CELL08C", "CELL12A", "CELL12B", "CELL12C", "CELL16A", "CELL16B", "CELL16C"], "start": "2026-11-03T15:30:00", "end": "2026-11-03T18:30:00", "split": "dev"}
+{"id": "INC032", "fault": "sleeping_cell", "cells": ["CELL12A"], "start": "2026-11-08T16:30:00", "end": "2026-11-08T18:45:00", "split": "dev"}
+{"id": "INC033", "fault": "power_failure", "cells": ["CELL14C"], "start": "2026-11-09T11:15:00", "end": "2026-11-09T14:00:00", "split": "dev"}
+{"id": "INC034", "fault": "interference", "cells": ["CELL12B"], "start": "2026-11-11T17:30:00", "end": "2026-11-11T18:45:00", "split": "dev"}
+{"id": "INC035", "fault": "planned_maintenance", "cells": ["CELL17C"], "start": "2026-11-03T23:45:00", "end": "2026-11-04T01:45:00", "split": "dev"}
+{"id": "INC036", "fault": "bad_config_change", "cells": ["CELL10A"], "start": "2026-11-03T09:15:00", "end": "2026-11-03T10:15:00", "split": "dev"}
+{"id": "INC037", "fault": "transport_degradation", "cells": ["CELL03A", "CELL03B", "CELL03C", "CELL07A", "CELL07B", "CELL07C", "CELL11A", "CELL11B", "CELL11C", "CELL15A", "CELL15B", "CELL15C", "CELL19A", "CELL19B", "CELL19C"], "start": "2026-11-08T14:30:00", "end": "2026-11-08T17:15:00", "split": "dev"}
+{"id": "INC038", "fault": "sleeping_cell", "cells": ["CELL06A"], "start": "2026-11-10T05:30:00", "end": "2026-11-10T07:45:00", "split": "dev"}
+{"id": "INC039", "fault": "power_failure", "cells": ["CELL00B"], "start": "2026-11-11T20:15:00", "end": "2026-11-11T22:30:00", "split": "dev"}
+{"id": "INC040", "fault": "interference", "cells": ["CELL03B"], "start": "2026-11-04T11:45:00", "end": "2026-11-04T14:30:00", "split": "dev"}
+{"id": "INC041", "fault": "planned_maintenance", "cells": ["CELL01A"], "start": "2026-11-06T15:30:00", "end": "2026-11-06T17:30:00", "split": "dev"}
+{"id": "INC042", "fault": "bad_config_change", "cells": ["CELL02C"], "start": "2026-11-07T06:45:00", "end": "2026-11-07T09:15:00", "split": "dev"}
+{"id": "INC043", "fault": "transport_degradation", "cells": ["CELL00A", "CELL00B", "CELL00C", "CELL04A", "CELL04B", "CELL04C", "CELL08A", "CELL08B", "CELL08C", "CELL12A", "CELL12B", "CELL12C", "CELL16A", "CELL16B", "CELL16C"], "start": "2026-11-12T14:00:00", "end": "2026-11-12T15:15:00", "split": "dev"}
+{"id": "INC044", "fault": "sleeping_cell", "cells": ["CELL03B"], "start": "2026-11-11T13:45:00", "end": "2026-11-11T16:15:00", "split": "dev"}
+{"id": "INC045", "fault": "power_failure", "cells": ["CELL11C"], "start": "2026-11-07T22:15:00", "end": "2026-11-07T23:45:00", "split": "dev"}
+{"id": "INC046", "fault": "interference", "cells": ["CELL17B"], "start": "2026-11-11T04:15:00", "end": "2026-11-11T07:15:00", "split": "dev"}
+{"id": "INC047", "fault": "planned_maintenance", "cells": ["CELL05C"], "start": "2026-11-10T20:30:00", "end": "2026-11-10T22:45:00", "split": "dev"}
+{"id": "INC048", "fault": "bad_config_change", "cells": ["CELL14B"], "start": "2026-11-10T02:45:00", "end": "2026-11-10T04:30:00", "split": "test"}
+{"id": "INC049", "fault": "transport_degradation", "cells": ["CELL03A", "CELL03B", "CELL03C", "CELL07A", "CELL07B", "CELL07C", "CELL11A", "CELL11B", "CELL11C", "CELL15A", "CELL15B", "CELL15C", "CELL19A", "CELL19B", "CELL19C"], "start": "2026-11-03T18:15:00", "end": "2026-11-03T19:45:00", "split": "test"}
+{"id": "INC050", "fault": "sleeping_cell", "cells": ["CELL03A"], "start": "2026-11-06T22:45:00", "end": "2026-11-07T00:30:00", "split": "test"}
+{"id": "INC051", "fault": "power_failure", "cells": ["CELL00A"], "start": "2026-11-12T08:15:00", "end": "2026-11-12T09:45:00", "split": "test"}
+{"id": "INC052", "fault": "interference", "cells": ["CELL05B"], "start": "2026-11-08T00:15:00", "end": "2026-11-08T01:15:00", "split": "test"}
+{"id": "INC053", "fault": "planned_maintenance", "cells": ["CELL03A"], "start": "2026-11-10T22:30:00", "end": "2026-11-11T01:30:00", "split": "test"}
+{"id": "INC054", "fault": "bad_config_change", "cells": ["CELL07C"], "start": "2026-11-14T01:45:00", "end": "2026-11-14T04:00:00", "split": "test"}
+{"id": "INC055", "fault": "transport_degradation", "cells": ["CELL02A", "CELL02B", "CELL02C", "CELL06A", "CELL06B", "CELL06C", "CELL10A", "CELL10B", "CELL10C", "CELL14A", "CELL14B", "CELL14C", "CELL18A", "CELL18B", "CELL18C"], "start": "2026-11-12T23:45:00", "end": "2026-11-13T00:45:00", "split": "test"}
+{"id": "INC056", "fault": "sleeping_cell", "cells": ["CELL09C"], "start": "2026-11-13T22:15:00", "end": "2026-11-14T00:45:00", "split": "test"}
+{"id": "INC057", "fault": "power_failure", "cells": ["CELL08B"], "start": "2026-11-10T12:15:00", "end": "2026-11-10T14:45:00", "split": "test"}
+{"id": "INC058", "fault": "interference", "cells": ["CELL02A"], "start": "2026-11-12T06:30:00", "end": "2026-11-12T09:00:00", "split": "test"}
+{"id": "INC059", "fault": "planned_maintenance", "cells": ["CELL01A"], "start": "2026-11-06T01:30:00", "end": "2026-11-06T02:45:00", "split": "test"}
+{"id": "INC060", "fault": "bad_config_change", "cells": ["CELL04B"], "start": "2026-11-11T09:30:00", "end": "2026-11-11T11:00:00", "split": "test"}
+{"id": "INC061", "fault": "transport_degradation", "cells": ["CELL02A", "CELL02B", "CELL02C", "CELL06A", "CELL06B", "CELL06C", "CELL10A", "CELL10B", "CELL10C", "CELL14A", "CELL14B", "CELL14C", "CELL18A", "CELL18B", "CELL18C"], "start": "2026-11-09T06:00:00", "end": "2026-11-09T07:00:00", "split": "test"}
+{"id": "INC062", "fault": "sleeping_cell", "cells": ["CELL02A"], "start": "2026-11-02T00:00:00", "end": "2026-11-02T01:30:00", "split": "test"}
+{"id": "INC063", "fault": "power_failure", "cells": ["CELL11B"], "start": "2026-11-04T03:45:00", "end": "2026-11-04T06:00:00", "split": "test"}
+{"id": "INC064", "fault": "interference", "cells": ["CELL13A"], "start": "2026-11-02T13:00:00", "end": "2026-11-02T14:15:00", "split": "test"}
+{"id": "INC065", "fault": "planned_maintenance", "cells": ["CELL18B"], "start": "2026-11-06T10:15:00", "end": "2026-11-06T12:45:00", "split": "test"}
+{"id": "INC066", "fault": "bad_config_change", "cells": ["CELL03A"], "start": "2026-11-07T09:00:00", "end": "2026-11-07T11:15:00", "split": "test"}
+{"id": "INC067", "fault": "transport_degradation", "cells": ["CELL00A", "CELL00B", "CELL00C", "CELL04A", "CELL04B", "CELL04C", "CELL08A", "CELL08B", "CELL08C", "CELL12A", "CELL12B", "CELL12C", "CELL16A", "CELL16B", "CELL16C"], "start": "2026-11-09T18:15:00", "end": "2026-11-09T21:00:00", "split": "test"}
+{"id": "INC068", "fault": "sleeping_cell", "cells": ["CELL02B"], "start": "2026-11-04T11:00:00", "end": "2026-11-04T13:45:00", "split": "test"}
+{"id": "INC069", "fault": "power_failure", "cells": ["CELL09C"], "start": "2026-11-12T05:45:00", "end": "2026-11-12T08:30:00", "split": "test"}
+{"id": "INC070", "fault": "interference", "cells": ["CELL06B"], "start": "2026-11-03T19:45:00", "end": "2026-11-03T21:15:00", "split": "test"}
+{"id": "INC071", "fault": "planned_maintenance", "cells": ["CELL02A"], "start": "2026-11-09T07:15:00", "end": "2026-11-09T09:15:00", "split": "test"}

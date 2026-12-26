@@ -1,0 +1,8 @@
+{"default": "rules",
+ "profiles": {
+  "rules":     {"type": "rules"},
+  "anthropic": {"type": "anthropic", "base_url": "https://api.anthropic.com/v1", "key_env": "ANTHROPIC_API_KEY", "model_env": "ANTHROPIC_MODEL", "model": "claude-sonnet-5-6"},
+  "openai":    {"type": "openai", "base_url": "https://api.openai.com/v1", "key_env": "OPENAI_API_KEY", "model_env": "OPENAI_MODEL"},
+  "litellm":   {"type": "openai", "base_url": "http://localhost:4000/v1", "key_env": "LITELLM_API_KEY", "model_env": "LITELLM_MODEL"},
+  "local":     {"type": "openai", "base_url": "http://localhost:11434/v1", "model_env": "LOCAL_MODEL"}
+ }}

@@ -1,0 +1,6 @@
+# Lab only: default passwords, no TLS. Add Langfuse from its official compose file.
+services:
+  kafka: {image: "apache/kafka:4.1.0", ports: ["9092:9092"]}
+  postgres: {image: "postgres:17", environment: {POSTGRES_PASSWORD: lab}, ports: ["127.0.0.1:5432:5432"]}
+  opa: {image: "openpolicyagent/opa:1.9.0", command: ["run", "--server", "--addr=0.0.0.0:8181", "/policy"], volumes: ["./policy:/policy"], ports: ["127.0.0.1:8181:8181"]}
+  temporal: {image: "temporalio/temporal:latest", command: ["server", "start-dev", "--ip", "0.0.0.0"], ports: ["127.0.0.1:7233:7233"]}

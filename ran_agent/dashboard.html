@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RAN agent dashboard</title>
+<style>:root{color-scheme:light dark}body{font:14px system-ui;max-width:1100px;margin:auto;padding:16px}
+.f{display:flex;flex-wrap:wrap;gap:8px}.s{flex:1;min-width:200px;border:2px solid #888;border-radius:8px;padding:8px;overflow:auto;max-height:260px}
+.ok{border-color:#1a7f4b}.failed{border-color:#c0392b}table{border-collapse:collapse;width:100%}td,th{border:1px solid #8886;padding:4px 8px;text-align:left}button,select{padding:6px}</style>
+<h1>RAN agent dashboard</h1><select id="inc"></select> <select id="prof"></select> <button id="go">Run agent</button> <button id="cap">Capability check</button>
+<h2>Flow</h2><div class="f" id="flow"></div><h2>Run history</h2><table id="runs"></table><h2>Capability: correct / total by signal strength</h2><table id="caps"></table>
+<h2>Failure drills</h2><div id="btn"></div><table id="drill"></table>
+<script>
+const $=i=>document.getElementById(i),get=async u=>{const r=await fetch(u);if(!r.ok)throw alertBox(r.statusText);return r.json()}
+const alertBox=m=>{$('flow').textContent='Request failed: '+m;return Error(m)}
+const el=(t,x,p)=>{const e=document.createElement(t);if(x!==undefined)e.textContent=x;p&&p.append(e);return e}
+const row=(t,c,h)=>{const r=el('tr',undefined,t);c.forEach(v=>el(h?'th':'td',v,r))}
+get('/api/init').then(d=>{d.incidents.forEach((i,n)=>el('option',i.id+' '+i.cell,$('inc')).value=n);d.profiles.forEach(p=>el('option',p,$('prof')))
+$('go').onclick=async()=>{const i=d.incidents[$('inc').value];$('flow').textContent='Running…'
+const r=await get(`/api/run?cell=${i.cell}&at=${i.at}&profile=${$('prof').value}`);$('flow').textContent=''
+for(const s of r.steps){const b=el('div',undefined,$('flow'));b.className='s '+s.status;el('b',`${s.name} · ${s.status} · ${s.ms} ms`,b);el('pre',JSON.stringify(s.out,null,1),b);await new Promise(f=>setTimeout(f,400))}
+$('runs').textContent='';row($('runs'),['Cell','Time','Model','Cause','ms','Failed steps'],1);r.runs.forEach(x=>row($('runs'),[x.cell,x.at,x.profile,x.cause,x.ms,x.failed]))}
+$('cap').onclick=async()=>{const c=await get('/api/capability?profile='+$('prof').value);$('caps').textContent='';row($('caps'),['Fault','Full','60%','30%'],1)
+for(const[f,v]of Object.entries(c))row($('caps'),[f,...['1.0','0.6','0.3'].map(k=>v[k].join(' / '))])}
+row($('drill'),['Step','Fault','Safeguard','Result','Lesson','Fix'],1)
+d.drills.forEach(id=>[0,1].forEach(g=>{const b=el('button',id+(g?' with safeguard':' without'),$('btn'));b.onclick=async()=>{const x=await get(`/api/drill?id=${id}&guard=${g}`);row($('drill'),[x.step,x.fault,g?'on':'off',x.result,x.lesson,x.fix])}}))})
+</script>
